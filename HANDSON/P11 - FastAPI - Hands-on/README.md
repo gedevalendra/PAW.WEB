@@ -33,3 +33,9 @@ Menjalankan server dari folder `starter/` (`python -m fastapi dev main.py`) pada
 
 ![Web Run](./image/web-run.png)
 
+### Bagian 1 — Langkah 2: Buka `/` dan `/docs` (Execute Beranda)
+
+Menguji endpoint `GET /` melalui Swagger UI (`/docs`) → **Try it out** → **Execute** (`200 OK`).
+
+![Docs Execute Beranda](./image/bg1.lkh2.png)
+
