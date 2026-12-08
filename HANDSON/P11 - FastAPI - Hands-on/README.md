@@ -51,3 +51,9 @@ Memasang `CORSMiddleware` untuk `http://localhost:3000` di `starter/main.py` dan
 
 ![Sesudah CORS](./image/bg1.lkh4_sesudah.png)
 
+### Bagian 2 — Langkah 1: `GET /matkul` (Query Parameter `sks` & `batas`)
+
+Mengimplementasikan `TODO 1` (`GET /matkul` dengan `sks` opsional dan `batas` bawaan `5 + 2 = 7`).
+
+![GET Matkul](./image/bg2.lkh1.png)
+
