@@ -75,3 +75,11 @@ Menguji pengiriman body tidak valid di `/docs` (`POST /matkul`) dan mencatat `lo
 
 ![Validasi Body POST 422](./image/bg3.lkh3.png)
 
+### Bagian 4 — Langkah 1 & 2: 5 Endpoint CRUD `/matkul` & Pengujian di `/docs`
+
+Melengkapi seluruh endpoint CRUD (`GET`, `GET /{kode}`, `POST`, `PUT`, `DELETE`) dan menguji respons normal, `422`, serta `404` di `/docs`.
+
+![Uji Endpoint CRUD 1](./image/bg4.lkh2.1.png)
+
+![Uji Endpoint CRUD 2](./image/bg4.lkh2.2.png)
+
