@@ -62,4 +62,14 @@ def tambah(m: MatkulIn):
     return baru
 
 
-# TODO 4: PUT /matkul/{kode} dan DELETE /matkul/{kode} (204)
+@app.put("/matkul/{kode}")
+def ubah(kode: str, m: MatkulIn):
+    for i, item in enumerate(DATA):
+        if item["kode"] == kode:
+            terbaru = {**item, **m.model_dump()}
+            DATA[i] = terbaru
+            return terbaru
+    raise HTTPException(status_code=404, detail="Mata kuliah tidak ditemukan")
+
+
+# TODO 4: DELETE /matkul/{kode} (204)
