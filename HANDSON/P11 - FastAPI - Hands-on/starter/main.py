@@ -24,6 +24,11 @@ DATA: list[dict] = [
 def beranda():
     return {"pesan": "API KRS berjalan"}
 
+
+@app.get("/halo/{nama}")
+def halo(nama: str):
+    return {"pesan": f"Halo, {nama}!"}
+
 @app.get("/matkul")
 def daftar(sks: int | None = None, batas: int = 7):
     hasil = [m for m in DATA if sks is None or m["sks"] == sks]
