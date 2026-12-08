@@ -57,3 +57,9 @@ Mengimplementasikan `TODO 1` (`GET /matkul` dengan `sks` opsional dan `batas` ba
 
 ![GET Matkul](./image/bg2.lkh1.png)
 
+### Bagian 2 — Langkah 2: `GET /matkul/{kode}` (Path Parameter & 404)
+
+Mengimplementasikan `TODO 2` (`GET /matkul/{kode}` yang mengembalikan detail mata kuliah atau `404` bila tidak ditemukan).
+
+![GET Matkul Detail](./image/bg2.lkh2.png)
+
