@@ -63,3 +63,9 @@ Mengimplementasikan `TODO 2` (`GET /matkul/{kode}` yang mengembalikan detail mat
 
 ![GET Matkul Detail](./image/bg2.lkh2.png)
 
+### Bagian 2 — Langkah 3: Uji Validasi `/matkul?sks=tiga` (422)
+
+Menguji `GET /matkul?sks=tiga` menghasilkan HTTP `422` (`int_parsing`: `"Input should be a valid integer, unable to parse string as an integer"`).
+
+![Validasi 422](./image/bg2.lkh3.png)
+
