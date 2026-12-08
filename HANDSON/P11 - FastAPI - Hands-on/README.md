@@ -69,3 +69,9 @@ Menguji `GET /matkul?sks=tiga` menghasilkan HTTP `422` (`int_parsing`: `"Input s
 
 ![Validasi 422](./image/bg2.lkh3.png)
 
+### Bagian 3 — Langkah 3: Uji Validasi Body `POST /matkul` (422)
+
+Menguji pengiriman body tidak valid di `/docs` (`POST /matkul`) dan mencatat `loc` serta `msg` pada respons HTTP `422`.
+
+![Validasi Body POST 422](./image/bg3.lkh3.png)
+
