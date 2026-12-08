@@ -39,3 +39,15 @@ Menguji endpoint `GET /` melalui Swagger UI (`/docs`) → **Try it out** → **E
 
 ![Docs Execute Beranda](./image/bg1.lkh2.png)
 
+### Bagian 1 — Langkah 3 & 4: Pasang CORS & Uji Halaman KRS P7
+
+Memasang `CORSMiddleware` untuk `http://localhost:3000` di `starter/main.py` dan membandingkan Console halaman KRS P7 (`http://localhost:3000`).
+
+**Sebelum CORS dipasang** (`blocked by CORS policy`, `net::ERR_FAILED 200 (OK)`, `TypeError: Failed to fetch`):
+
+![Sebelum CORS](./image/bg1.lkh4_sebelum.png)
+
+**Sesudah CORS dipasang** (`Berhasil fetch API KRS: {pesan: 'API KRS berjalan'}`):
+
+![Sesudah CORS](./image/bg1.lkh4_sesudah.png)
+
