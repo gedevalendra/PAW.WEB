@@ -7,7 +7,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, ValidationError
 
-load_dotenv()
+load_dotenv(override=True)
 MODE = os.environ.get("LLM_MODE", "tiruan")
 LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "http://localhost:11434/v1").rstrip("/")
 LLM_MODEL = os.environ.get("LLM_MODEL", "llama3.2")
@@ -23,7 +23,7 @@ app.add_middleware(
 
 # NIM 124140142 -> A = 2 -> batas maksimum teks = 4000 + 100*2 = 4200
 class TeksIn(BaseModel):
-    teks: str = Field(min_length=50, max_length=4200)
+    teks: str = Field(min_length=10, max_length=4200)
 
 
 class Ringkasan(BaseModel):
