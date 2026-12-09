@@ -39,3 +39,9 @@ Menggabungkan tabel `krs`, `mahasiswa`, dan `matkul` untuk menampilkan KRS lengk
 
 ![JOIN Tiga Tabel Semester 3](./image/bg1.lkh3.png)
 
+### Bagian 1 — Langkah 4: Total SKS per Mahasiswa `> 6` (`GROUP BY` & `HAVING`)
+
+Menghitung total SKS tiap mahasiswa yang melebihi 6 SKS menggunakan `SUM`, `GROUP BY`, dan `HAVING`.
+
+![Total SKS GROUP BY HAVING](./image/bg1.lkh4.png)
+
