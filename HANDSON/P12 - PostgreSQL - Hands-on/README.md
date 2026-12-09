@@ -51,3 +51,9 @@ Melengkapi `get_db()` dan model `Matkul(Base)`, lalu menjalankan `coba.py` untuk
 
 ![SQLAlchemy coba.py](./image/bg2.lkh2.png)
 
+### Bagian 3 — Langkah 1–4: Alembic, FastAPI + PostgreSQL, & Uji Persistensi
+
+Inisialisasi Alembic, migrasi kolom `deskripsi` (`alembic upgrade head`), endpoint CRUD `/matkul` ke PostgreSQL, serta bukti data tetap ada setelah server dimatikan dan dinyalakan ulang.
+
+![Uji Persistensi PostgreSQL](./image/bg3.lkh4.png)
+
