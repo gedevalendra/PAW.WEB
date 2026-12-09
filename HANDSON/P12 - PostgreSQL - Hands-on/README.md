@@ -45,3 +45,9 @@ Menghitung total SKS tiap mahasiswa yang melebihi 6 SKS menggunakan `SUM`, `GROU
 
 ![Total SKS GROUP BY HAVING](./image/bg1.lkh4.png)
 
+### Bagian 2 — Langkah 1 & 2: SQLAlchemy `database.py`, `models.py`, & `coba.py`
+
+Melengkapi `get_db()` dan model `Matkul(Base)`, lalu menjalankan `coba.py` untuk mencetak mata kuliah ber-SKS 3 urut nama.
+
+![SQLAlchemy coba.py](./image/bg2.lkh2.png)
+
