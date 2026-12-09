@@ -16,3 +16,14 @@ Soal ada di `Lembar Hands-on P12.pdf`. Setelah setiap tingkat, tukar laptop deng
 Buat basis data `krs_NIM` dan pengguna sendiri. Jalankan `psql -d krs_NIM -f schema.sql` lalu `-f seed.sql` dari folder `starter/`. Salin `.env.example` menjadi `.env` dan isi `DATABASE_URL`. Pasang pustaka dengan `pip install -r requirements.txt`.
 
 Solusi rujukan (`solusi/`) dan kunci (`kunci/`) dipegang pengajar dan tidak ikut di repo.
+
+---
+
+## Dokumentasi Pengerjaan
+
+### Bagian 1 — Langkah 1: Membuat Database `krs_124140142`, `schema.sql`, & `seed.sql`
+
+Membuat database `krs_124140142`, menjalankan `schema.sql` dan `seed.sql`, lalu memeriksa daftar tabel dengan `\dt`.
+
+![Buat DB dan Seed](./image/bg1.lkh1.png)
+
