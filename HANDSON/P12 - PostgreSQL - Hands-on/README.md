@@ -33,3 +33,9 @@ Menambahkan data diri (`124140142` — `Gede Valendra`) ke tabel `mahasiswa` dan
 
 ![Insert Mahasiswa dan KRS](./image/bg1.lkh2.png)
 
+### Bagian 1 — Langkah 3: Query KRS Semester 3 (`JOIN` Tiga Tabel)
+
+Menggabungkan tabel `krs`, `mahasiswa`, dan `matkul` untuk menampilkan KRS lengkap semester 3.
+
+![JOIN Tiga Tabel Semester 3](./image/bg1.lkh3.png)
+
