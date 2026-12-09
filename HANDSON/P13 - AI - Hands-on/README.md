@@ -16,3 +16,14 @@ Soal ada di `Lembar Hands-on P13.pdf`. Setelah setiap tingkat, tukar laptop deng
 Salin `.env.example` menjadi `.env`. Tanpa model, isi `LLM_MODE=tiruan` agar endpoint membalas contoh tetap. Dengan Ollama: pasang Ollama, jalankan `ollama pull llama3.2`, isi `LLM_BASE_URL=http://localhost:11434/v1`. Dengan penyedia berbayar: isi alamat, model, dan kunci dari dokumentasinya.
 
 Solusi rujukan (`solusi/`) dan kunci (`kunci/`) dipegang pengajar dan tidak ikut di repo.
+
+---
+
+## Dokumentasi Pengerjaan
+
+### Bagian 2 — Langkah 1 & 2: `POST /ringkas` & Uji Teks Terlalu Pendek (`422`)
+
+Implementasi `TeksIn` (`min_length=50`, `max_length=4200`), `Ringkasan`, `PROMPT_SISTEM`, dan `tanya_llm`. Pengujian teks `< 50` karakter di `/docs` mengembalikan HTTP `422 Unprocessable Content`.
+
+![Uji Teks Terlalu Pendek 422](./image/bg2.lkh2.png)
+
