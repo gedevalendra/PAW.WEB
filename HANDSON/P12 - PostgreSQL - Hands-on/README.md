@@ -27,3 +27,9 @@ Membuat database `krs_124140142`, menjalankan `schema.sql` dan `seed.sql`, lalu 
 
 ![Buat DB dan Seed](./image/bg1.lkh1.png)
 
+### Bagian 1 — Langkah 2: `INSERT` Mahasiswa & 3 Mata Kuliah ke `krs`
+
+Menambahkan data diri (`124140142` — `Gede Valendra`) ke tabel `mahasiswa` dan 3 mata kuliah semester 3 ke tabel `krs` melalui `query.sql`.
+
+![Insert Mahasiswa dan KRS](./image/bg1.lkh2.png)
+
